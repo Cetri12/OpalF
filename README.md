@@ -57,5 +57,25 @@ opens a basic http server that sends a reply when pinged
 for ping()
 `ping(adress)`
 pings an http server for its reply
+
+for timestamp()
+`timestamp`
+prints the date and time. You can use two of these and do the math if you don't want to use stopwatch()
+
+for stopwatch()
+`start = stopwatch()`
+`#stuff happens`
+`stopwatch(start=start, stop=True)`
+
+start has to be stored in a variable and passed back into the function, but this means you can also set start to whenever you want
+
+for sysinfo()
+`sysinfo(display=True)`
+Prints general information about the computer, OS, platform, python version, and current directory
+
+cleansplit()
+splits by whitespace, perserving that whitespace in itself, along with tabs and newlines. Major for whitespace based parsers
+
+
 # 📦 File Size
 opalf v1.0 is currently 4KB
