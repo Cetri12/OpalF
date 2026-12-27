@@ -41,5 +41,21 @@ pass in any number of frames (2d lists/arrays), and an optional delay= for bette
 For clearlines()
 clears the number of lines put in via ANSII escape codes. Used in animate() to clear the frames without wiping the whole terminal.
 
+for loading()
+adds 3 types of loading animations: spinner, bar, and loading
+it can be used like this: `loading(type="spinner",duration=10)`
+Or for a prompt for the spinner: `loading(type="spinner",duration=10,prompt="Loading")`
+
+for html()
+`html(file)`
+opens a .html file in the browser
+
+for localserver()
+`localserver(adress, port, text)`
+opens a basic http server that sends a reply when pinged
+
+for ping()
+`ping(adress)`
+pings an http server for its reply
 # 📦 File Size
 opalf v1.0 is currently 4KB
