@@ -20,6 +20,10 @@ For decant (string decantenation):
 `decant(text, piece)`
 piece is taken out of text
 
+For typewrite
+`typewrite(text,delay)`
+prints text like a typewriter, handling the loops and end = "" for you
+
 For cin:
 `cin(type, prompt)`
 Functions like C++'s std::cin combined with input()
