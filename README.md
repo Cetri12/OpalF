@@ -31,5 +31,11 @@ ex:
 `box("hi","|--)`
 Output: --|hi|--
 
+For animate()
+pass in any number of frames (2d lists/arrays), and an optional delay= for better control and they will be animated (and cleared after each frame)
+
+For clearlines()
+clears the number of lines put in via ANSII escape codes. Used in animate() to clear the frames without wiping the whole terminal.
+
 # 📦 File Size
 opalf v1.0 is currently 4KB
