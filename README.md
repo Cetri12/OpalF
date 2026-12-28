@@ -78,4 +78,4 @@ splits by whitespace, perserving that whitespace in itself, along with tabs and 
 
 
 # 📦 File Size
-opalf v1.0 is currently 4KB
+opalf v1.0 is currently 7.52KB
